@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Covenant CachyOS Builder</title>
-  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="images/mark.svg" />
   <meta name="description" content="Builder de ISO customizada do CachyOS com branding próprio e otimizações de performance com detecção automática de hardware." />
-  <meta name="theme-color" content="#070b16" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="design.css" />
 </head>
@@ -17,472 +17,117 @@
   <nav id="nav">
     <div class="container nav-inner">
       <a href="#" class="logo" aria-label="Covenant CachyOS">
-        <span class="brand-name"><img src="images/covenant-machctrl-logo.png" alt="Covenant — MachCtrl" class="brand-wordmark" width="2172" height="724" /><span class="brand-sub">CACHYOS BUILDER</span></span>
+        <img src="images/mark.svg" width="38" height="38" alt="">Covenant
       </a>
       <ul class="nav-links" id="navLinks">
-        <li><a data-i18n="i001" href="#uso">Uso</a></li>
-        <li><a data-i18n="i002" href="#build">Build</a></li>
-        <li><a data-i18n="i003" href="#otimizacoes">Otimizações</a></li>
-        <li><a data-i18n="i004" href="#instalador">Instalador</a></li>
-        <li><a data-i18n="i005" href="#extras">Extras</a></li>
+        <li><a href="#uso"><span data-i18n="light0">Perfis</span></a></li>
+        <li><a href="#instalador"><span data-i18n="light1">Instalação</span></a></li>
+        <li><a href="#otimizacoes"><span data-i18n="light2">Otimizações</span></a></li>
+        <li><a href="machctrl.html">MachCtrl <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
       </ul>
-      <div class="nav-right">
-        <div id="langSwitch"></div>
+      <div class="nav-right"><div id="langSwitch"></div>
+        <a class="github" href="https://github.com/araujo791/Covenant-CachyOs-Builder">GitHub <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
       </div>
     </div>
   </nav>
-
   <main id="main-content">
-  <div class="ambient-mesh" aria-hidden="true"><span></span><span></span><span></span></div>
-  <header class="hero">
-    <div class="container hero-layout">
-      <div class="hero-copy">
-      <div class="hero-kicker"><span class="kicker-line"></span> CACHYOS / CUSTOM ISO BUILDER</div>
-      <img class="hero-wordmark" src="images/covenant-machctrl-logo.png" alt="Covenant — MachCtrl" width="2172" height="724" fetchpriority="high" />
-      <div class="badge">
-        <span class="badge-dot"></span>
-        <span data-i18n="i006">Em desenvolvimento ativo</span>
-      </div>
-      <h1 data-i18n="d_hero">Seu hardware.<br>Seu potencial.<br><span>Sem limites.</span></h1>
-
-
-      <p data-i18n="i008" class="lead">Builder de ISO customizada do CachyOS com branding Covenant, Plasma/KDE e Hyprland. As otimizações usam <strong style="color: var(--text)">detecção automática de hardware</strong> e são aplicadas no sistema instalado, no primeiro boot.</p>
-
-      <div class="hero-actions">
-        <a data-i18n="d_download" href="https://drive.google.com/file/d/18riNjNtt9kDBmlh3xDS_bhbXn6V3-SP_/view?usp=sharing" id="btn-download" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download da ISO <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-        <a data-i18n="i010" href="#uso" class="btn btn-ghost">Como usar <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-        <a data-i18n="b_readme" href="https://github.com/araujo791/Covenant-CachyOs-Builder#readme" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">README no GitHub <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-
-      </div>
-
-      <div class="system-readout" aria-hidden="true"><span class="readout-prompt">❯</span><span class="readout-path">covenant</span><span class="readout-separator">~/</span><span class="readout-command">hardware.auto_detect()</span><span class="readout-caret"></span></div>
-      <div class="hero-footnote"><span class="micro-dot"></span><span data-i18n="d_based">Base CachyOS. Identidade Covenant.</span></div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-meta"><span>COVENANT × MACHCTRL</span><span>01 — ∞</span></div>
-        <div class="core-scene">
-          <canvas class="neural-field"></canvas>
-          <div class="holo-floor"></div><div class="orbit orbit-scanner"></div>
-          <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
-          <div class="orbit-cross cross-one"></div><div class="orbit-cross cross-two"></div>
-          <div class="core-stack">
-            <div class="core-layer layer-bottom"></div><div class="core-layer layer-middle"></div>
-            <div class="core-layer layer-top"><span class="chip-circuit"></span></div>
-          </div>
-          <img class="core-brand-emblem" src="images/favicon.png" alt="" width="500" height="500" />
-          <div class="art-tag tag-top"><span class="micro-dot"></span>HARDWARE AWARE</div>
-          <div class="art-tag tag-bottom">ARCH BASED <span>↗</span></div>
-          <span class="coordinate coord-left">X 08.24</span><span class="coordinate coord-right">Y 64.00</span>
+    <header class="landscape">
+      <img id="scene" src="images/lake5.webp" alt="" fetchpriority="high">
+      <div class="container intro">
+        <div class="eyebrow"><i></i> CACHYOS ISO BUILDER</div>
+        <h1>Covenant<br><em>CachyOS</em></h1>
+        <p><span data-i18n="light3">Crie sua ISO do CachyOS com o visual Covenant. Preserve os ajustes originais ou escolha o perfil Max para priorizar desempenho.</span></p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://drive.google.com/file/d/18riNjNtt9kDBmlh3xDS_bhbXn6V3-SP_/view?usp=sharing" target="_blank" rel="noopener"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span data-i18n="light4">Baixar ISO</span></a>
+          <a class="btn btn-ghost" href="#uso"><span data-i18n="light5">Comparar perfis</span><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
         </div>
-        <div class="art-bottom"><span>ENGINEERED FOR YOUR MACHINE</span><div class="signal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-      </div>
-    </div>
-    <div class="container hero-bottom"><span data-i18n="d_scroll">Explore o que está por dentro</span><a href="#uso" aria-label="Explorar / Explore">↓</a><span class="hero-platforms">PLASMA <span>+</span> HYPRLAND</span></div>
-  </header>
-
-  <!-- Estatísticas -->
-  <div class="stats">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat reveal-up">
-          <div class="stat-num"><span data-count="10">10</span></div>
-          <div data-i18n="i012" class="stat-label">slides de branding</div>
-        </div>
-        <div class="stat reveal-up delay-1">
-          <div class="stat-num"><span data-count="10">10</span></div>
-          <div data-i18n="i013" class="stat-label">categorias de otimização</div>
-        </div>
-        <div class="stat reveal-up delay-2">
-          <div class="stat-num"><span data-count="3">3</span><span>×</span></div>
-          <div data-i18n="i014" class="stat-label">retry automático no build</div>
-        </div>
-        <div class="stat reveal-up delay-3">
-          <div class="stat-num"><span data-count="2">2</span></div>
-          <div data-i18n="i015" class="stat-label">desktops: Plasma e Hyprland</div>
+        <div class="release" data-i18n="release">ISO de 22/11/2026 · Para usar as correções de dezembro, gere sua ISO abaixo.</div>
+        <div class="scenes">
+          <span aria-live="polite"><b id="counter">01</b> / 04</span>
+          <button aria-label="Anterior" id="previous"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button aria-label="Próxima" id="next"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         </div>
       </div>
-    </div>
-  </div>
-
-  <section class="showcase" id="filme">
-    <div class="container showcase-layout">
-      <div class="showcase-copy">
-        <div class="section-label" data-i18n="d_action_label">Em ação</div>
-        <h2 class="section-title" data-i18n="d_action_title">Uma nova perspectiva.<br>O mesmo controle.</h2>
-        <p class="section-desc" data-i18n="d_action_desc">Conheça a experiência Covenant: um ambiente com identidade própria, do primeiro boot ao seu próximo projeto.</p>
-        <span class="film-caption"><span class="micro-dot"></span> COVENANT / FILM 001</span>
+    </header>
+    <section id="uso" class="container">
+      <div class="eyebrow"><span data-i18n="light6">Perfis de compilação</span></div>
+      <h2><span data-i18n="light7">Escolha seu perfil</span></h2>
+      <p><span data-i18n="light8">Para gerar sua própria ISO, execute o comando do perfil na pasta do projeto.</span></p>
+      <div class="pair" id="build">
+        <article>
+          <div class="symbol"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h5m4 0h9M8 5v6m-5 5h12m4 0h2m-6-3v6"/></svg></div>
+          <h3><span data-i18n="light9">Equilibrado</span> <small><span data-i18n="light10">Padrão</span></small></h3>
+          <p><span data-i18n="light11">Mantém as políticas de energia, as mitigações da CPU, a ZRAM e os ajustes de disco do CachyOS.</span></p>
+          <div class="command"><code>bash build-iso.sh</code><button class="copy-btn" data-copy="bash build-iso.sh" data-i18n="i020">Copiar</button></div>
+        </article>
+        <article class="max">
+          <div class="symbol"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 10-13h-8z"/></svg></div>
+          <h3>Performance Max</h3>
+          <p><span data-i18n="light12">Prioriza CPU e GPU, ajusta rede e discos e desativa ZRAM e mitigações da CPU. Aumenta o consumo e reduz a proteção.</span></p>
+          <div class="command"><code>bash build-iso.sh --performance-max</code><button class="copy-btn" data-copy="bash build-iso.sh --performance-max" data-i18n="i020">Copiar</button></div>
+        </article>
       </div>
-      <div class="hero-video-wrap">
-        <div class="video-toolbar"><span>COVENANT IN MOTION</span><span>▶ 01</span></div>
-        <div class="hero-video">
+      <a class="more" href="https://github.com/araujo791/Covenant-CachyOs-Builder#readme"><span data-i18n="light13">Ver requisitos e documentação</span> <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
+    <section id="instalador">
+      <div class="container pair">
+        <div>
+          <div class="eyebrow">Calamares</div>
+          <h2><span data-i18n="light14">Da ISO ao primeiro boot</span></h2>
+          <ol>
+            <li><span data-i18n="light15">Baixe a imagem pronta ou clone o builder em um sistema Arch compatível. Para compilar na RAM, acrescente <code>-r</code> ao comando escolhido.</span></li>
+            <li><span data-i18n="light16">A ISO gerada fica em <code>cachyos-live-iso/out/desktop/</code>. Faça backup dos seus dados antes de gravar o pendrive e instalar pelo Calamares com internet.</span></li>
+            <li><span data-i18n="light17">No primeiro boot, aguarde o serviço concluir os temas e pacotes antes de reiniciar ou atualizar. Confira o resultado abaixo.</span></li>
+          </ol>
+          <div class="command"><code>systemctl status covenant-first-boot --no-pager</code><button class="copy-btn" data-copy="systemctl status covenant-first-boot --no-pager" data-i18n="i020">Copiar</button></div>
+        </div>
+        <div id="filme">
+          <div class="hero-video">
           <a class="video-poster" href="https://www.youtube.com/watch?v=Dfk93Atdj3I" data-video="https://www.youtube.com/embed/Dfk93Atdj3I?si=CDuF2HIxKee4FfHu" target="_blank" rel="noopener noreferrer">
             <img class="poster-backdrop" src="images/Captura_de_tela_20261010_111819.png" alt="" width="1920" height="1038" loading="lazy" />
             <span class="play-ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7V5Z"/></svg></span>
-            <span class="poster-title"><img src="images/covenant-machctrl-logo.png" alt="Covenant — MachCtrl" width="2172" height="724" /><span>IN MOTION</span></span>
             <span class="poster-caption" data-i18n="d_watch">Assistir à apresentação</span>
-          </a>
+          </a></div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Uso -->
-  <section id="uso">
-    <div class="container">
-      <div data-section="01" data-i18n="i016" class="section-label reveal-up">Começar</div>
-      <h2 data-i18n="i017" class="section-title reveal-up delay-1">Como fazer o build</h2>
-      <p data-i18n="i018" class="section-desc reveal-up delay-2">Dois modos de build. O modo RAM é mais rápido, mas exige bastante memória livre.</p>
-
-      <div class="grid grid-2 reveal-up delay-3" style="margin-bottom: 28px;">
+    </section>
+    <section id="otimizacoes" class="container">
+      <div class="eyebrow">Performance Max</div>
+      <h2><span data-i18n="light18">O que muda na Max</span></h2>
+      <p><span data-i18n="light19">Os ajustes dependem dos drivers e do hardware. Consulte a configuração ativa com <code>covenant-check.sh</code>.</span></p>
+      <div class="opt-tabs" id="optTabs">
+        <button class="opt-tab" data-tab="0"><span data-i18n="light20">CPU / GPU</span></button>
+        <button class="opt-tab" data-tab="1"><span data-i18n="light21">Kernel</span></button>
+        <button class="opt-tab" data-tab="2"><span data-i18n="light22">Memória</span></button>
+        <button class="opt-tab" data-tab="3"><span data-i18n="light23">Rede</span></button>
+        <button class="opt-tab" data-tab="4"><span data-i18n="light24">Discos e IRQ</span></button>
+        <button class="opt-tab" data-tab="5"><span data-i18n="light25">Áudio</span></button>
+        <button class="opt-tab" data-tab="6"><span data-i18n="light26">Compilação</span></button>
+      </div>
+      <div class="opt-panel" id="panel-0"><span data-i18n="light27">Governor e EPP em performance, inclusive em notebooks. Ativa o Turbo Intel quando disponível, solicita DPM alto em GPUs compatíveis e persistência na NVIDIA.</span></div>
+      <div class="opt-panel" id="panel-1"><span data-i18n="light28">Aplica preempt=full, limita C-states e desativa mitigações da CPU com mitigations=off. Isso reduz a proteção contra vulnerabilidades do processador.</span></div>
+      <div class="opt-panel" id="panel-2"><span data-i18n="light29">Desativa ZRAM e usa swappiness 10. Mantém a swap em disco, reserva Huge Pages conforme a RAM e configura transparent_hugepage=always.</span></div>
+      <div class="opt-panel" id="panel-3"><span data-i18n="light30">Configura TCP BBR, fila fq_pie, TCP Fast Open e buffers TCP de até 128 MiB.</span></div>
+      <div class="opt-panel" id="panel-4"><span data-i18n="light31">Seleciona none para NVMe, mq-deadline para SSD SATA e bfq para HDD. Ajusta afinidade de interrupções e opções de montagem para Btrfs, Ext4, F2FS e XFS.</span></div>
+      <div class="opt-panel" id="panel-5"><span data-i18n="light32">Configura o PipeWire em 48 kHz, com quantum padrão de 512 amostras e intervalo de 64 a 1024.</span></div>
+      <div class="opt-panel" id="panel-6"><span data-i18n="light33">Ajusta o makepkg para usar os processadores disponíveis e compilar código C e Rust para a CPU local.</span></div>
+    </section>
+    <section id="extras">
+      <div class="container pair">
+        <img class="preview" src="images/Captura_de_tela_20261010_111819.png" alt="MachCtrl" loading="lazy">
         <div>
-          <div data-i18n="i019" class="code-label">Build normal</div>
-          <div class="code-block">
-            <div class="code-head"><i></i><i></i><i></i></div>
-            <button data-i18n="i020" class="copy-btn" data-copy="bash build-iso.sh">Copiar</button>
-            <div class="code-body"><code><span class="code-cmd">bash</span> build-iso.sh</code></div>
-          </div>
-        </div>
-        <div>
-          <div data-i18n="i021" class="code-label">Build em RAM</div>
-          <div class="code-block">
-            <div class="code-head"><i></i><i></i><i></i></div>
-            <button data-i18n="i022" class="copy-btn" data-copy="bash build-iso.sh -r">Copiar</button>
-            <div class="code-body"><code><span class="code-cmd">bash</span> build-iso.sh <span class="code-flag">-r</span></code></div>
-          </div>
+          <div class="eyebrow"><span data-i18n="light34">Nos dois perfis</span></div>
+          <h2><span data-i18n="light35">O visual Covenant</span></h2>
+          <p><span data-i18n="light36">Os dois perfis incluem temas para GRUB e Plymouth, tela de abertura do Plasma e 20 papéis de parede. O primeiro boot instala o Pamac e, quando incluído na ISO, o MachCtrl para acompanhar sensores e ventoinhas.</span></p>
+          <a class="more" href="machctrl.html"><span data-i18n="light37">Conhecer o MachCtrl</span> <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
         </div>
       </div>
-
-      <div data-i18n="i023" class="code-label reveal-up delay-1">ISO gerada</div>
-      <div class="code-block reveal-up delay-1" style="margin-bottom: 28px;">
-        <div class="code-head"><i></i><i></i><i></i></div>
-        <div class="code-body"><code>cachyos-live-iso/out/desktop/<span class="code-path">Covenant-CachyOS-*.iso</span></code></div>
-      </div>
-
-      <div class="docs-checksum">
-      <div data-i18n="b_checksum_label" class="code-label">Conferir a integridade da ISO (SHA256)</div>
-      <div class="code-block">
-        <div class="code-head"><i></i><i></i><i></i></div>
-        <button class="copy-btn" data-i18n="i020" data-copy="cd cachyos-live-iso/out/desktop &amp;&amp; sha256sum -c Covenant-CachyOS-*.iso.sha256">Copiar</button>
-        <div class="code-body"><code>cd cachyos-live-iso/out/desktop &amp;&amp; sha256sum -c Covenant-CachyOS-*.iso.sha256</code></div>
-      </div>
-      </div>
-
-      <div data-i18n="i024" class="code-label reveal-up delay-2">Gravar no pendrive</div>
-      <div class="code-block reveal-up delay-2">
-        <div class="code-head"><i></i><i></i><i></i></div>
-        <button data-i18n="i025" class="copy-btn" data-copy="sudo dd if='<iso>' of=/dev/sdX bs=4M status=progress oflag=sync">Copiar</button>
-        <div class="code-body"><code><span class="code-cmd">sudo dd</span> if=<span class="code-path">'&lt;iso&gt;'</span> of=<span class="code-path">/dev/sdX</span> bs=4M status=progress oflag=sync</code></div>
-      </div>
-
-      <div data-i18n="i026" class="note reveal-up delay-3"><strong>Live e sistema instalado:</strong> <code>packages.x86_64</code> define apenas os pacotes do live. A instalação online usa <code>netinstall.yaml</code>; MachCtrl e Pamac são instalados por <code>covenant-post-install.sh</code> no primeiro boot.</div>
-    </div>
-  </section>
-
-  <!-- O que o build faz -->
-  <section id="build">
-    <div class="container">
-      <div data-section="02" data-i18n="i027" class="section-label reveal-up">Pipeline</div>
-      <h2 data-i18n="i028" class="section-title reveal-up delay-1">O que o build faz</h2>
-      <p data-i18n="i029" class="section-desc reveal-up delay-2">Do zero até a ISO final, com retry automático e correções defensivas.</p>
-
-      <div class="steps" id="steps">
-        <div class="steps-fill" id="stepsFill"></div>
-        <div class="step reveal-up">
-          <div class="step-num">1</div>
-          <div>
-            <h4 data-i18n="i030">Dependências e mirrors</h4>
-            <p data-i18n="i031">Instala git, archiso e cachyos-rate-mirrors. Seleciona os mirrors mais rápidos e atualiza os bancos de pacotes.</p>
-          </div>
-        </div>
-        <div class="step reveal-up">
-          <div class="step-num">2</div>
-          <div>
-            <h4 data-i18n="i032">Clone e patch do Calamares</h4>
-            <p data-i18n="i033">Clona o cachyos-live-iso oficial e patcha o <code>calamares-online.sh</code> para não reinstalar o Calamares (causa raiz do instalador não abrir + perda de branding).</p>
-          </div>
-        </div>
-        <div class="step reveal-up">
-          <div class="step-num">3</div>
-          <div>
-            <h4 data-i18n="i034">Pacotes e branding</h4>
-            <p data-i18n="i035">Aplica a lista enxuta do live, 10 slides Covenant, suíte de temas (GRUB 1080p + Plymouth) e 20 wallpapers no live e no sistema instalado. A seleção de desktops fica restrita a Plasma/KDE e Hyprland.</p>
-          </div>
-        </div>
-        <div class="step reveal-up">
-          <div class="step-num">4</div>
-          <div>
-            <h4 data-i18n="i036">Hooks de segurança</h4>
-            <p data-i18n="i037">Reaplica o branding via hook e antes de iniciar o Calamares. O live bloqueia a reinstalação dos pacotes Calamares com IgnorePkg. O covenant-target-setup preserva o arquivo upstream.</p>
-          </div>
-        </div>
-        <div class="step reveal-up">
-          <div class="step-num">5</div>
-          <div>
-            <h4 data-i18n="i038">MachCtrl + auto-correção</h4>
-            <p data-i18n="i039">Compila machctrl-bin com makepkg, cria um repositório pacman local e embute o pacote na ISO. Verifica as bibliotecas do Calamares com ldd e tenta corrigir o boost-libs via Arch Linux Archive.</p>
-          </div>
-        </div>
-        <div class="step reveal-up">
-          <div class="step-num">6</div>
-          <div>
-            <h4 data-i18n="i040">ISO final</h4>
-            <p data-i18n="i041">Gera arquivos de otimização pós-instalação, configura makepkg.conf, nomeia a ISO como Covenant-CachyOS-&lt;data&gt;-&lt;sufixo&gt;, builda com retry automático (3×) e gera checksum SHA256 da imagem.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Otimizações -->
-  <section id="otimizacoes">
-    <div class="container">
-      <div data-section="03" data-i18n="i042" class="section-label reveal-up">Performance</div>
-      <h2 data-i18n="i043" class="section-title reveal-up delay-1">Otimizações pós-instalação</h2>
-      <p data-i18n="i044" class="section-desc reveal-up delay-2">Rodam <strong style="color: var(--text)">apenas no sistema instalado</strong>, uma vez no primeiro boot, via <code>covenant-first-boot.service</code>. O marcador <code>/var/lib/covenant-setup-done</code> impede a repetição. Nunca na sessão live.</p>
-
-      <div class="opt-tabs reveal-up delay-3" id="optTabs">
-        <button data-i18n="i045" class="opt-tab active" data-tab="cpu">CPU / GPU</button>
-        <button data-i18n="i046" class="opt-tab" data-tab="rede">Rede</button>
-        <button data-i18n="i047" class="opt-tab" data-tab="memoria">Memória / ZRAM</button>
-        <button data-i18n="i048" class="opt-tab" data-tab="io">I/O</button>
-        <button data-i18n="i049" class="opt-tab" data-tab="irq">IRQ</button>
-        <button data-i18n="i050" class="opt-tab" data-tab="fs">Filesystem</button>
-        <button data-i18n="b_audio_tab" class="opt-tab" data-tab="audio">Áudio / Desktop</button>
-        <button data-i18n="i051" class="opt-tab" data-tab="kernel">Kernel / scx</button>
-        <button data-i18n="b_themes_tab" class="opt-tab" data-tab="temas">Temas / Boot</button>
-        <button data-i18n="i052" class="opt-tab" data-tab="outros">Outros</button>
-      </div>
-
-      <div class="opt-panel active reveal-up delay-3" id="panel-cpu">
-        <ul class="opt-list">
-          <li><span data-i18n="i053"><strong>Desktop:</strong> governor e EPP <code>performance</code>. <strong>Notebook:</strong> governor adaptativo <code>powersave</code>/<code>schedutil</code>, EPP <code>balance_performance</code> e C-States liberados.</span></li>
-          <li><span data-i18n="i054">iGPU e dGPU em alto rendimento: <code>power_dpm_force_performance_level=high</code> e <code>power_dpm_state=performance</code>, inclusive em notebooks.</span></li>
-          <li><span data-i18n="i055">Intel Turbo Boost liberado com <code>no_turbo=0</code>. O perfil de Turbo e GPU também é aplicado quando a máquina está na bateria.</span></li>
-          <li><span data-i18n="b_cpu_service"><code>covenant-cpu-governor.service</code> reaplica o perfil a cada boot; a detecção de notebook usa bateria em <code>/sys/class/power_supply/BAT*</code> e o tipo de chassi DMI.</span></li>
-          <li><span data-i18n="b_nvidia">NVIDIA Persistence Mode: <code>nvidia-smi -pm 1</code>, se os drivers proprietários estiverem presentes.</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-rede">
-        <ul class="opt-list">
-          <li><span data-i18n="i056">TCP <strong>BBR</strong> + <code>fq</code> como qdisc padrão, com packet pacing para o BBRv3.</span></li>
-          <li><span data-i18n="i057">Buffers contra bufferbloat: <code>rmem_max</code>/<code>wmem_max</code> em 32 MB (<code>33554432</code>), <code>optmem_max=65536</code>, <code>somaxconn=8192</code> e <code>netdev_max_backlog=16384</code>.</span></li>
-          <li><span data-i18n="i058"><code>tcp_timestamps=0</code>, <code>tcp_slow_start_after_idle=0</code> e <code>tcp_fin_timeout=10</code>.</span></li>
-          <li><span data-i18n="i059"><code>tcp_fastopen=3</code> — Fast Open em cliente e servidor</span></li>
-          <li><span data-i18n="i060"><code>tcp_mtu_probing=1</code> — MTU Path Discovery automático</span></li>
-          <li><span data-i18n="i061">Módulo <code>tcp_bbr</code> carregado no boot</span></li>
-          <li><span data-i18n="b_network_extra"><code>tcp_notsent_lowat=16384</code> para reduzir enfileiramento; <code>tcp_syncookies=1</code> e <code>tcp_tw_reuse=1</code>.</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-memoria">
-        <ul class="opt-list">
-          <li><span data-i18n="i062"><code>swappiness=100</code> e <code>vfs_cache_pressure=50</code>, ajustados para o uso de ZRAM.</span></li>
-          <li><span data-i18n="i063"><code>page-cluster=0</code> — sem readahead agressivo de swap, adequado à ZRAM.</span></li>
-          <li><span data-i18n="i064"><code>compaction_proactiveness=20</code> e defrag de THP não bloqueante com <code>defer+madvise</code>.</span></li>
-          <li><span data-i18n="i065">Huge Pages de 2 MB conforme a RAM: 1024 páginas com ≥32 GB; 512 com ≥16 GB; abaixo de 16 GB, THP sob demanda sem reserva fixa.</span></li>
-          <li><span data-i18n="i066"><strong>ZRAM com zstd:</strong> swap comprimido em RAM, com tamanho de aproximadamente metade da RAM e teto de 16 GB.</span></li>
-          <li><span data-i18n="i067">Dirty pacing por bytes: <code>dirty_bytes=268435456</code> (256 MB), <code>dirty_background_bytes=134217728</code> (128 MB) e intervalos de 500/1000 cs.</span></li>
-          <li><span data-i18n="b_max_map"><code>vm.max_map_count=2147483642</code> para jogos e Steam Proton.</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-io">
-        <ul class="opt-list">
-          <li><span data-i18n="i068"><strong>NVMe:</strong> scheduler <code>none</code>, <code>nr_requests=1024</code>, <code>read_ahead_kb=256</code></span></li>
-          <li><span data-i18n="i069"><strong>SSD SATA:</strong> <code>mq-deadline</code>, <code>rq_affinity=2</code>, <code>add_random=0</code></span></li>
-          <li><span data-i18n="i070"><strong>HDD:</strong> <code>bfq</code>, <code>read_ahead_kb=2048</code> + hdparm <code>-B 255</code> / <code>-S 0</code></span></li>
-          <li><span data-i18n="i071">Regras udev com prefixo <code>99-</code> (sobrescrevem defaults da CachyOS)</span></li>
-          <li><span data-i18n="i072"><code>fstrim.timer</code> habilitado</span></li>
-          <li><span data-i18n="b_hdparm">HDDs com <code>hdparm -B 255</code> e <code>-S 0</code>, persistidos em <code>69-covenant-hdparm.rules</code>.</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-irq">
-        <ul class="opt-list">
-          <li><span data-i18n="i073">IRQs de NVMe, GPUs AMD/NVIDIA/Intel, Ethernet e WiFi fixadas na primeira metade dos núcleos disponíveis.</span></li>
-          <li><span data-i18n="i074"><code>covenant-irq-affinity.service</code> aplica as afinidades. O <code>irqbalance.service</code> é parado e mascarado para preservá-las.</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-fs">
-        <ul class="opt-list">
-          <li><span data-i18n="b_btrfs"><strong>Btrfs:</strong> <code>noatime</code>, <code>space_cache=v2</code>, <code>compress=zstd:1</code> e <code>discard=async</code>.</span></li>
-          <li><span data-i18n="b_ext4"><strong>Ext4:</strong> <code>noatime</code> e <code>commit=60</code> para intervalo de flushing de 60 segundos.</span></li>
-          <li><span data-i18n="i075"><strong>F2FS:</strong> <code>noatime</code>, <code>nodiscard</code>, <code>compress_algorithm=lz4</code>, <code>lazytime</code></span></li>
-          <li><span data-i18n="i076"><strong>XFS:</strong> <code>noatime</code>, <code>nodiscard</code>, <code>logbsize=256k</code>, <code>allocsize=64m</code></span></li>
-          <li><span data-i18n="i077">Backup de <code>/etc/fstab</code> em <code>fstab.covenant-backup</code> antes das alterações.</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-audio">
-        <ul class="opt-list">
-          <li><span data-i18n="b_pipewire"><strong>PipeWire:</strong> 48 kHz, quantum dinâmico de 64 a 1024 amostras, em <code>99-covenant-lowlatency.conf</code>.</span></li>
-          <li><span data-i18n="b_kwin"><strong>KWin / KDE Wayland:</strong> <code>LatencyPolicy=Lower</code> e <code>GLCore=true</code> em <code>/etc/xdg/kwinrc</code>. Preferências do usuário em <code>~/.config/kwinrc</code> prevalecem.</span></li>
-          <li><span data-i18n="b_shaders"><strong>Shaders:</strong> <code>MESA_SHADER_CACHE_MAX_SIZE=50G</code>, <code>__GL_SHADER_DISK_CACHE_SIZE=53687091200</code> e <code>RADV_PERFTEST=aco</code> em <code>/etc/environment</code>.</span></li>
-          <li><span data-i18n="b_baloo"><strong>Baloo:</strong> indexação apenas básica, configurada em <code>/etc/xdg/baloofilerc</code>.</span></li>
-          <li><span data-i18n="b_ananicy"><strong>ananicy-cpp + cachyos-ananicy-rules:</strong> daemon de auto-nice habilitado para priorizar CPU e I/O de jogos e janelas em primeiro plano.</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-kernel">
-        <ul class="opt-list">
-          <li><span data-i18n="b_bootloaders">Merge de parâmetros em <strong>GRUB e systemd-boot</strong>, preservando opções existentes como <code>quiet</code> e <code>splash</code>.</span></li>
-          <li><span data-i18n="b_cmdline"><code>mitigations=off</code>, <code>transparent_hugepage=madvise</code>, <code>nowatchdog</code>, <code>amdgpu.ppfeaturemask=0xffffffff</code> e <code>amd_pstate=active</code>.</span></li>
-          <li><span data-i18n="b_kernel_latency">Latência e temporização: <code>split_lock_detect=off</code>, <code>preempt=full</code>, <code>tsc=reliable</code>, <code>clocksource=tsc</code> e <code>skew_tick=1</code>.</span></li>
-          <li><span data-i18n="b_cstates">Somente desktops recebem <code>processor.max_cstate=1</code> e <code>intel_idle.max_cstate=1</code>; notebooks mantêm C-States livres.</span></li>
-          <li><span data-i18n="b_scx"><strong>scx_loader:</strong> seleciona <code>scx_rusty</code> quando há ≥2 nós NUMA e <code>scx_lavd</code> em desktops comuns de alto desempenho/jogos.</span></li>
-          <li><span data-i18n="b_sched_slice"><code>kernel.sched_cfs_bandwidth_slice_us=3000</code> para fatias menores de escalonamento.</span></li>
-          <li><span data-i18n="i078"><code>sched_autogroup_enabled=1</code> — isolamento dinâmico de grupos de tarefas no desktop. ISOs antigas podem ter o valor 0.</span></li>
-          <li><span data-i18n="i079"><code>nmi_watchdog=0</code> junto de <code>nowatchdog</code> nos parâmetros de boot.</span></li>
-          <li><span data-i18n="i080"><code>perf_event_paranoid=-1</code> + <code>kptr_restrict=0</code> — profiling sem root</span></li>
-          <li><span data-i18n="i081"><code>unprivileged_userns_clone=1</code> — Flatpak, containers rootless e Chromium sandbox</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-temas">
-        <ul class="opt-list">
-          <li><span data-i18n="b_theme_grub"><strong>GRUB Custom 1080p:</strong> resolução 1920x1080/1280x720, fontes Open Sans anti-serrilhado (compiladas com autohint inteligente), seletor 9-slice PNG32 truecolor e logo Covenant transparente.</span></li>
-          <li><span data-i18n="b_theme_plymouth"><strong>Plymouth Boot &amp; Shutdown:</strong> inicialização e desligamento em tela preta pura, sem poluição de logs do systemd, com logo Covenant em alta resolução (750x250) e barra de progresso cyan elegante.</span></li>
-          <li><span data-i18n="b_theme_staging"><strong>Staging e Instalação Automática:</strong> suíte de temas embutida no airootfs em <code>/usr/local/share/covenant-target-files/themes/</code> e ativada no primeiro boot pelo <code>covenant-post-install.sh</code>.</span></li>
-          <li><span data-i18n="b_theme_wallpapers"><strong>20 Wallpapers Covenant:</strong> coletânea exclusiva em alta resolução embutida no live e copiada diretamente para o sistema instalado.</span></li>
-        </ul>
-      </div>
-
-      <div class="opt-panel" id="panel-outros">
-        <ul class="opt-list">
-          <li><span data-i18n="i082"><strong>Journald:</strong> persistente, comprimido, teto de 256 MB, arquivos de 32 MB e retenção de 1 semana. Coredumps com <code>Storage=none</code>.</span></li>
-          <li><span data-i18n="i083"><strong>makepkg:</strong> <code>MAKEFLAGS="-j$(nproc)"</code>, <code>CFLAGS="-march=native"</code>, <code>RUSTFLAGS="-C target-cpu=native"</code></span></li>
-          <li><span data-i18n="i084"><strong>Polkit:</strong> grupo <code>wheel</code> monta discos, desbloqueia volumes criptografados e ejeta mídia sem senha. Permissões do MachCtrl para governors, GPU e ventoinhas evitam prompts contínuos de root.</span></li>
-          <li><span data-i18n="i085"><strong>Limites:</strong> <code>nofile</code> e <code>memlock</code> elevados; <code>inotify.max_user_watches=524288</code> e <code>max_user_instances=1024</code>.</span></li>
-          <li><span data-i18n="i086"><strong>Verificação:</strong> <code>sudo covenant-check.sh</code> audita governor, EPP, boot, rede, discos, IRQs, áudio, ananicy, polkit e outros ajustes.</span></li>
-          <li><span data-i18n="b_systemd"><strong>Systemd:</strong> <code>RuntimeWatchdogSec=0</code>, <code>DefaultTimeoutStopSec=10s</code> e <code>DefaultTimeoutStartSec=15s</code>. Serviços sem timeout próprio podem ser interrompidos após 15 s; o primeiro boot declara 900 s.</span></li>
-          <li><span data-i18n="b_bluetooth"><strong>Bluetooth:</strong> <code>bluetooth.service</code> é habilitado no primeiro boot se <code>bluez</code> estiver instalado.</span></li>
-        </ul>
-      </div>
-      <div class="note" data-i18n="b_tradeoffs"><strong>Consumo e proteção:</strong> a distinção desktop/notebook vale para governor, EPP e C-States. Turbo Intel e perfil alto das GPUs também são aplicados em bateria, aumentando consumo e temperatura. <code>mitigations=off</code> reduz a proteção contra vulnerabilidades da CPU.</div>
-      <div class="docs-audit">
-      <div data-i18n="b_audit_label" class="code-label">Verificar as otimizações após reiniciar no sistema instalado</div>
-      <div class="code-block">
-        <div class="code-head"><i></i><i></i><i></i></div>
-        <button class="copy-btn" data-i18n="i020" data-copy="sudo covenant-check.sh">Copiar</button>
-        <div class="code-body"><code><span class="code-cmd">sudo</span> covenant-check.sh</code></div>
-      </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Instalador -->
-  <section id="instalador">
-    <div class="container">
-      <div data-section="04" data-i18n="i087" class="section-label reveal-up">Calamares</div>
-      <h2 data-i18n="i088" class="section-title reveal-up delay-1">Instalador customizado</h2>
-      <p data-i18n="i089" class="section-desc reveal-up delay-2">Modo instalação online, com branding Covenant e seleção enxuta de desktops.</p>
-
-      <div class="grid grid-3" style="margin-bottom: 40px;">
-        <div class="card tilt reveal-up delay-1">
-          <div class="card-icon purple" data-icon="grid">🎨</div>
-          <h3 data-i18n="i090">Branding Covenant</h3>
-          <p data-i18n="i091">10 slides PNG próprios durante a instalação, aplicados via staging neutro + reescrita do show.qml.</p>
-        </div>
-        <div class="card tilt reveal-up delay-2">
-          <div class="card-icon cyan" data-icon="grid">🖥️</div>
-          <h3 data-i18n="i092">Plasma + Hyprland</h3>
-          <p data-i18n="i093">A tela de seleção oferece apenas “Sem Ambiente”, “Plasma Desktop” e “Hyprland”. Os demais desktops saem.</p>
-        </div>
-        <div class="card tilt reveal-up delay-3">
-          <div class="card-icon green" data-icon="sliders">⚙️</div>
-          <h3 data-i18n="i094">Otimizações no target</h3>
-          <p data-i18n="i095">covenant-target-setup injetado no shellprocess-before-online.conf, preservando o upstream do CachyOS.</p>
-        </div>
-      </div>
-
-      <h3 data-i18n="i096" class="reveal-up" style="font-size: 1.3rem; margin-bottom: 16px; letter-spacing: -0.02em;">Por que o Calamares não abria</h3>
-      <p data-i18n="i097" class="reveal-up delay-1" style="color: var(--text-muted); margin-bottom: 22px; font-size: 0.95rem;">
-        O botão Launch Installer chamava <code>calamares-online.sh</code>,
-        que fazia <code>pacman -Sy cachyos-calamares-next</code>
-        antes de abrir o GUI. Em distro rolling isso quebra de dois jeitos:
-      </p>
-
-      <div class="grid grid-2" style="margin-bottom: 24px;">
-        <div class="card tilt reveal-up delay-2">
-          <h3 data-i18n="i098" style="color: var(--red);">Instalador não abre</h3>
-          <p data-i18n="i099">O pacote novo vem compilado contra boost/qt/python que não existem no squashfs congelado da ISO.</p>
-        </div>
-        <div class="card tilt reveal-up delay-3">
-          <h3 data-i18n="i100" style="color: var(--orange);">Personalizações somem</h3>
-          <p data-i18n="i101">O pacman restaura show.qml, netinstall.yaml, packagechooser e shellprocess originais.</p>
-        </div>
-      </div>
-
-      <div data-i18n="i102" class="note reveal-up"><strong>Defesa em camadas:</strong> o launcher atualiza o keyring sem reinstalar o Calamares. IgnorePkg protege os pacotes do instalador; o hook reaplica o branding antes do exec. O reparo do boost-libs consulta o Arch Linux Archive e fixa a versão no live; se não conseguir baixar, o build só avisa e continua.</div>
-    </div>
-  </section>
-
-  <!-- Extras -->
-  <section id="extras">
-    <div class="container">
-      <div data-section="05" data-i18n="i103" class="section-label reveal-up">Pré-instalados</div>
-      <h2 data-i18n="i104" class="section-title reveal-up delay-1">Ferramentas embutidas</h2>
-      <p data-i18n="i105" class="section-desc reveal-up delay-2">Instaladas automaticamente no primeiro boot do sistema instalado.</p>
-
-      <div class="grid grid-2" style="margin-bottom: 60px;">
-        <div class="card product-card reveal-up delay-1">
-          <div class="product-identity"><img src="images/favicon.png" alt="Logo MachCtrl" class="product-logo" width="500" height="500" loading="lazy" /><div><span class="product-eyebrow" data-i18n="d_native_tool">Controle de hardware</span><h3 data-i18n="i106">MachCtrl 3.0</h3></div></div>
-          <p data-i18n="i107">Monitor e otimizador nativo para CachyOS, compilado do AUR e embutido na ISO. O primeiro boot instala o pacote local via pacman -U e o remove após sucesso. Em caso de falha, ele permanece em /usr/local/share/covenant-target-files/ para instalação manual.</p>
-          <a data-i18n="i108" href="machctrl.html" class="btn btn-primary" style="margin-top: 18px; padding: 9px 18px; font-size: 0.85rem;">Ver prints e detalhes →</a>
-        </div>
-        <div class="card tilt reveal-up delay-2">
-          <div class="card-icon cyan" data-icon="box">📦</div>
-          <h3 data-i18n="i109">Pamac</h3>
-          <p data-i18n="i110">Gerenciador gráfico com suporte a AUR, do repositório oficial do CachyOS. O pós-instalação aguarda DNS, sincroniza os bancos e instala o Pamac. Após 5 minutos sem rede, registra no log os comandos manuais para instalar Pamac e MachCtrl.</p>
-        </div>
-      </div>
-
-      <div data-i18n="i111" class="section-label reveal-up">Limpeza</div>
-      <h2 data-i18n="i112" class="section-title reveal-up delay-1" style="margin-bottom: 28px;">ISO enxuta</h2>
-      <div class="grid grid-3">
-        <div class="card tilt reveal-up delay-1">
-          <h3 data-i18n="i113">Documentação</h3>
-          <p data-i18n="i114">Limpeza apenas no chroot: documentação, fontes CJK, temas de ícones extras, cache de pacotes e logs. Preserva breeze, hicolor, Adwaita e cursores.</p>
-        </div>
-        <div class="card tilt reveal-up delay-2">
-          <h3 data-i18n="i115">Locales</h3>
-          <p data-i18n="i116">Mantém apenas pt_BR, en_US e en_GB.</p>
-        </div>
-        <div class="card tilt reveal-up delay-3">
-          <h3 data-i18n="i117">Firmware</h3>
-          <p data-i18n="i118">Remove NICs enterprise/datacenter. Preserva WiFi e Bluetooth.</p>
-        </div>
-      </div>
-      <div class="note docs-packages"><strong data-i18n="b_packages_title">O que permanece no live</strong><p data-i18n="b_packages_body">WiFi e Bluetooth (iwd, wpa_supplicant, bluez), impressão básica em rede e ferramentas de máquinas virtuais são preservados. scx-scheds, scx-tools, ananicy-cpp e zram-generator entram no live; a configuração e a ativação ocorrem no primeiro boot do sistema instalado. A lista do live não inclui pacotes NVIDIA nem ZFS.</p></div>
-    </div>
-  </section>
-
-  <!-- Status -->
-  <section>
-    <div class="container">
-      <div class="status-box reveal-up">
-        <h3 data-i18n="i119">Em desenvolvimento ativo</h3>
-        <p data-i18n="i120">Instalação online testada e funcional em hardware real — todas as otimizações, MachCtrl, Pamac, suíte de temas Covenant (GRUB 1080p + Plymouth) e a correção de dependências confirmados de ponta a ponta (build → live → instalação → primeiro boot). Valide o seu sistema a qualquer momento com sudo covenant-check.sh.</p>
-      </div>
-    </div>
-  </section>
-
+    </section>
   </main>
-  <footer>
-    <div class="container">
-      <a class="footer-brand" href="index.html"><img src="images/covenant-machctrl-logo.png" alt="Covenant — MachCtrl" width="2172" height="724" loading="lazy" /><span>CACHYOS BUILDER</span></a>
-      <span data-i18n="i122">Documentação do Covenant CachyOS Builder</span>
-    </div>
-  </footer>
-
+  <footer><div class="container"><a class="logo" href="#"><img src="images/mark.svg" width="38" height="38" alt="">Covenant</a><a href="https://github.com/araujo791/Covenant-CachyOs-Builder">GitHub <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></footer>
   <button id="toTop" aria-label="Voltar ao topo">↑</button>
-
   <script src="i18n.js"></script>
-  <button class="fx-toggle" id="fxToggle" type="button" aria-pressed="false" aria-label="Efeitos visuais" title="Efeitos visuais"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 2-9 12h7l-1 8L20 9h-7l1-7Z"/></svg><span>FX</span></button>
   <script src="site.js"></script>
-  <script src="effects.js"></script>
 </body>
 </html>

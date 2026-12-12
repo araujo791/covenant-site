@@ -1,4 +1,4 @@
-/* Shared navigation, content and accessibility. Decorative effects live in effects.js. */
+/* Navigation, media and accessibility */
 (() => {
   'use strict';
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -221,3 +221,16 @@
   localizeControls();
   addEventListener('langchange', localizeControls);
 })();
+
+const scene = document.getElementById('scene');
+if (scene) {
+  const slides = [5, 11, 4, 10];
+  let current = 0;
+  function move(step) {
+    current = (current + step + slides.length) % slides.length;
+    scene.src = 'images/lake' + slides[current] + '.webp';
+    document.getElementById('counter').textContent = String(current + 1).padStart(2, '0');
+  }
+  document.getElementById('previous').onclick = () => move(-1);
+  document.getElementById('next').onclick = () => move(1);
+}
