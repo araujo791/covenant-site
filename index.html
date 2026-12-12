@@ -26,15 +26,21 @@
         <li><a href="machctrl.html">MachCtrl <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
       </ul>
       <div class="nav-right"><div id="langSwitch"></div>
-        <a class="github" href="https://github.com/araujo791/Covenant-CachyOs-Builder">GitHub <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <button id="motion" aria-pressed="true" aria-label="Efeitos visuais"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2Q12 12 22 12Q12 12 12 22Q12 12 2 12Q12 12 12 2ZM19 2v5m-2.5-2.5h5"/></svg> FX</button>
         <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
       </div>
     </div>
   </nav>
   <main id="main-content">
     <header class="landscape">
-      <img id="scene" src="images/lake5.webp" alt="" fetchpriority="high">
+      <div class="mesh" aria-hidden="true"></div>
       <div class="container intro">
+        <div class="art" aria-hidden="true">
+          <div class="orbit"><i></i><i></i><i></i></div>
+          <div class="satellite"></div>
+          <img id="prism" src="images/prism.webp" alt="" width="1400" height="1400" fetchpriority="high">
+          <div class="coords">C / 01 &nbsp; · &nbsp; x86_64</div>
+        </div>
         <div class="eyebrow"><i></i> CACHYOS ISO BUILDER</div>
         <h1>Covenant<br><em>CachyOS</em></h1>
         <p><span data-i18n="light3">Crie sua ISO do CachyOS com o visual Covenant. Preserve os ajustes originais ou escolha o perfil Max para priorizar desempenho.</span></p>
@@ -43,11 +49,7 @@
           <a class="btn btn-ghost" href="#uso"><span data-i18n="light5">Comparar perfis</span><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
         </div>
         <div class="release" data-i18n="release">ISO de 22/11/2026 · Para usar as correções de dezembro, gere sua ISO abaixo.</div>
-        <div class="scenes">
-          <span aria-live="polite"><b id="counter">01</b> / 04</span>
-          <button aria-label="Anterior" id="previous"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-          <button aria-label="Próxima" id="next"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-        </div>
+
       </div>
     </header>
     <section id="uso" class="container">
@@ -68,7 +70,7 @@
           <div class="command"><code>bash build-iso.sh --performance-max</code><button class="copy-btn" data-copy="bash build-iso.sh --performance-max" data-i18n="i020">Copiar</button></div>
         </article>
       </div>
-      <a class="more" href="https://github.com/araujo791/Covenant-CachyOs-Builder#readme"><span data-i18n="light13">Ver requisitos e documentação</span> <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="more" href="#instalador"><span data-i18n="light13">Ver guia de instalação</span> ↓</a>
     </section>
     <section id="instalador">
       <div class="container pair">
@@ -76,7 +78,7 @@
           <div class="eyebrow">Calamares</div>
           <h2><span data-i18n="light14">Da ISO ao primeiro boot</span></h2>
           <ol>
-            <li><span data-i18n="light15">Baixe a imagem pronta ou clone o builder em um sistema Arch compatível. Para compilar na RAM, acrescente <code>-r</code> ao comando escolhido.</span></li>
+            <li><span data-i18n="light15">Baixe a imagem pronta ou use o builder em um sistema Arch compatível. Para compilar na RAM, acrescente <code>-r</code> ao comando escolhido.</span></li>
             <li><span data-i18n="light16">A ISO gerada fica em <code>cachyos-live-iso/out/desktop/</code>. Faça backup dos seus dados antes de gravar o pendrive e instalar pelo Calamares com internet.</span></li>
             <li><span data-i18n="light17">No primeiro boot, aguarde o serviço concluir os temas e pacotes antes de reiniciar ou atualizar. Confira o resultado abaixo.</span></li>
           </ol>
@@ -113,6 +115,17 @@
       <div class="opt-panel" id="panel-5"><span data-i18n="light32">Configura o PipeWire em 48 kHz, com quantum padrão de 512 amostras e intervalo de 64 a 1024.</span></div>
       <div class="opt-panel" id="panel-6"><span data-i18n="light33">Ajusta o makepkg para usar os processadores disponíveis e compilar código C e Rust para a CPU local.</span></div>
     </section>
+    <section class="gallery container">
+      <div class="eyebrow">Covenant Collection</div>
+      <h2 data-i18n="walls">Papéis de parede</h2>
+      <div class="wall"><img id="scene" src="images/lake5.webp" alt="" loading="lazy">
+        <div class="scenes">
+          <span aria-live="polite"><b id="counter">01</b> / 04</span>
+          <button aria-label="Anterior" id="previous"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button aria-label="Próxima" id="next"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
     <section id="extras">
       <div class="container pair">
         <img class="preview" src="images/Captura_de_tela_20261010_111819.png" alt="MachCtrl" loading="lazy">
@@ -125,7 +138,7 @@
       </div>
     </section>
   </main>
-  <footer><div class="container"><a class="logo" href="#"><img src="images/mark.svg" width="38" height="38" alt="">Covenant</a><a href="https://github.com/araujo791/Covenant-CachyOs-Builder">GitHub <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></footer>
+  <footer><div class="container"><a class="logo" href="#"><img src="images/mark.svg" width="38" height="38" alt="">Covenant</a><a href="machctrl.html">MachCtrl ↗</a></div></footer>
   <button id="toTop" aria-label="Voltar ao topo">↑</button>
   <script src="i18n.js"></script>
   <script src="site.js"></script>

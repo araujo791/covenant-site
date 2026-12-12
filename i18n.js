@@ -6,6 +6,7 @@
   'use strict';
 
   var EN = {
+    walls: 'Wallpapers',
     release: 'ISO dated Nov 22, 2026 · Build your own ISO below for the December fixes.',
     light0: "Profiles",
     light1: "Installation",
@@ -20,9 +21,9 @@
     light10: "Default",
     light11: "Keeps CachyOS power management, CPU mitigations, ZRAM and storage settings.",
     light12: "Prioritizes CPU and GPU, tunes networking and disks, and disables ZRAM and CPU mitigations. Uses more power and reduces protection.",
-    light13: "View requirements and documentation",
+    light13: "Installation guide",
     light14: "From ISO to first boot",
-    light15: "Download the provided image or clone the builder on a compatible Arch system. Add <code>-r</code> to your command to build in RAM.",
+    light15: "Download the provided image or use the builder on a compatible Arch system. Add <code>-r</code> to your command to build in RAM.",
     light16: "Find your ISO in <code>cachyos-live-iso/out/desktop/</code>. Back up your files before flashing a USB drive and installing through Calamares with internet access.",
     light17: "On first boot, let the service finish setting up themes and packages before restarting or updating. Check its status below.",
     light18: "Inside the Max profile",

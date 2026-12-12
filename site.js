@@ -31,6 +31,7 @@
 
   if ('IntersectionObserver' in window && !reducedMotion.matches) {
     document.documentElement.classList.add('motion-ready');
+    document.querySelectorAll("article, .gallery-item, .wall, .hero-video, .preview").forEach(node => node.classList.add("reveal-up"));
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -156,7 +157,7 @@
   const wins = [...document.querySelectorAll('.win')];
   let currentImage = 0;
   let returnFocus;
-  const background = [...document.querySelectorAll('main, nav, footer, #toTop, #fxToggle')];
+  const background = [...document.querySelectorAll('main, nav, footer, #toTop, #motion')];
   function showImage(i) {
     currentImage = (i + wins.length) % wins.length;
     const win = wins[currentImage];
@@ -234,3 +235,52 @@ if (scene) {
   document.getElementById('previous').onclick = () => move(-1);
   document.getElementById('next').onclick = () => move(1);
 }
+
+(() => {
+  const button = document.getElementById('motion');
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const area = document.querySelector('.landscape, .hero');
+  let enabled = true;
+  try { enabled = localStorage.getItem('covenant-motion') !== 'off'; } catch {}
+  function update() {
+    const active = enabled && !reduced.matches;
+    root.classList.toggle('fx', active);
+    button.setAttribute('aria-pressed', String(active));
+    const en = document.documentElement.lang === 'en';
+    button.title = reduced.matches
+      ? (en ? 'Reduced motion enabled on your device' : 'Movimento reduzido no dispositivo')
+      : (en ? 'Visual effects' : 'Efeitos visuais');
+    button.setAttribute('aria-label', button.title);
+    button.disabled = reduced.matches;
+  }
+  button.onclick = () => {
+    enabled = !enabled;
+    try { localStorage.setItem('covenant-motion', enabled ? 'on' : 'off'); } catch {}
+    update();
+  };
+  addEventListener('langchange', update);
+  reduced.addEventListener('change', update);
+  update();
+
+  for (const el of [area, ...document.querySelectorAll('article,.feat,.win')]) {
+    let frame;
+    el.addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse' || !enabled || reduced.matches) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const box = el.getBoundingClientRect();
+        const x = (e.clientX - box.left) / box.width;
+        const y = (e.clientY - box.top) / box.height;
+        el.style.setProperty('--px', x * 100 + '%');
+        el.style.setProperty('--py', y * 100 + '%');
+        el.style.setProperty('--rx', (0.5 - y) * 12 + 'deg');
+        el.style.setProperty('--ry', (x - 0.5) * 16 + 'deg');
+      });
+    });
+    el.addEventListener('pointerleave', () => {
+      cancelAnimationFrame(frame);
+      for (const key of ['--rx','--ry','--px','--py']) el.style.removeProperty(key);
+    });
+  }
+})();

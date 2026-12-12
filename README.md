@@ -1,6 +1,5 @@
 # Covenant CachyOS
 
-[Site oficial](https://araujo791.github.io/covenant-site/) · [Builder](https://github.com/araujo791/Covenant-CachyOs-Builder) · [MachCtrl](https://github.com/araujo791/machctrl)
 
 A página inicial compara os perfis Equilibrado e Performance Max, explica a instalação e apresenta os ajustes da Max. A página do MachCtrl reúne recursos, download e galeria.
 
