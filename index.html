@@ -46,9 +46,9 @@
         <p><span data-i18n="light3">Crie sua ISO do CachyOS com o visual Covenant. Preserve os ajustes originais ou escolha o perfil Max para priorizar desempenho.</span></p>
         <div class="actions">
           <a class="btn btn-primary" href="https://drive.google.com/file/d/18riNjNtt9kDBmlh3xDS_bhbXn6V3-SP_/view?usp=sharing" target="_blank" rel="noopener"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span data-i18n="light4">Baixar ISO</span></a>
-          <a class="btn btn-ghost" href="#uso"><span data-i18n="light5">Comparar perfis</span><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#comparacao"><span data-i18n="light5">Comparar perfis</span><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
         </div>
-        <div class="release" data-i18n="release">ISO de 22/11/2026 · Para usar as correções de dezembro, gere sua ISO abaixo.</div>
+        <div class="release" data-i18n="release">Download de 22/11/2026. Os perfis e recursos de dezembro estão disponíveis ao gerar uma nova ISO.</div>
 
       </div>
     </header>
@@ -69,6 +69,26 @@
           <p><span data-i18n="light12">Prioriza CPU e GPU, ajusta rede e discos e desativa ZRAM e mitigações da CPU. Aumenta o consumo e reduz a proteção.</span></p>
           <div class="command"><code>bash build-iso.sh --performance-max</code><button class="copy-btn" data-copy="bash build-iso.sh --performance-max" data-i18n="i020">Copiar</button></div>
         </article>
+      </div>
+      <div class="comparison" id="comparacao">
+        <h3 id="compare-heading"><span data-i18n="cmp_title">Equilibrado ou Max?</span></h3>
+        <p><span data-i18n="cmp_shared">Ambos incluem a identidade Covenant, o instalador Calamares, o Pamac e o suporte a Secure Boot. A escolha do perfil acontece ao gerar a ISO.</span></p>
+        <table aria-labelledby="compare-heading">
+          <thead><tr><th scope="col"><span data-i18n="cmp_area">Área</span></th><th scope="col"><span data-i18n="cmp_balanced">Equilibrado</span></th><th scope="col">Performance Max</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span data-i18n="cmp_0_0">CPU</span></th><td><span data-i18n="cmp_0_2">Gestão de energia do CachyOS</span></td><td><span data-i18n="cmp_0_4">Governor e EPP em performance, turbo Intel quando disponível e limite de C-states</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_1_0">GPU</span></th><td><span data-i18n="cmp_1_2">Política do driver</span></td><td><span data-i18n="cmp_1_4">DPM alto em GPUs compatíveis e modo persistente da NVIDIA</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_2_0">Kernel</span></th><td><span data-i18n="cmp_2_2">Preserva as mitigações da CPU</span></td><td><span data-i18n="cmp_2_4"><code>preempt=full</code> e <code>mitigations=off</code>. Menor proteção contra vulnerabilidades da CPU.</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_3_0">Memória</span></th><td><span data-i18n="cmp_3_2">Mantém ZRAM e swap existentes</span></td><td><span data-i18n="cmp_3_4">Desativa ZRAM, mantém swap em disco e ajusta swappiness para 10</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_4_0">Armazenamento</span></th><td><span data-i18n="cmp_4_2">Mantém escalonadores e opções de montagem</span></td><td><span data-i18n="cmp_4_4">NVMe com none, SSD SATA com mq-deadline e HDD com bfq. Ajusta o fstab.</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_5_0">Rede</span></th><td><span data-i18n="cmp_5_2">Configuração do CachyOS</span></td><td><span data-i18n="cmp_5_4">TCP BBR, fq_pie, TCP Fast Open e buffers de até 128 MiB</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_6_0">Áudio</span></th><td><span data-i18n="cmp_6_2">Configuração padrão do PipeWire</span></td><td><span data-i18n="cmp_6_4">48 kHz, quantum de 512 amostras e faixa de 64 a 1024</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_7_0">Compilação</span></th><td><span data-i18n="cmp_7_2">Mantém o makepkg.conf</span></td><td><span data-i18n="cmp_7_4">Compilação paralela e ajustes nativos para C e Rust. GCC com LTO ou Clang com ThinLTO sob demanda.</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_8_0">MachCtrl</span></th><td><span data-i18n="cmp_8_2">Pacote padrão quando disponível</span></td><td><span data-i18n="cmp_8_4">Pacote padrão ou versão com PGO e ThinLTO escolhida ao criar a ISO</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_9_0">Ferramentas</span></th><td><span data-i18n="cmp_9_2">Verificação com <code>covenant-check.sh</code></span></td><td><span data-i18n="cmp_9_4">Verificação do sistema, auditoria de pacotes, testes de desempenho e compilação seletiva</span></td></tr>
+            <tr><th scope="row"><span data-i18n="cmp_10_0">Diagnóstico</span></th><td><span data-i18n="cmp_10_2">Limites de logs do sistema</span></td><td><span data-i18n="cmp_10_4">Journal de até 256 MB por uma semana. Coredumps desativados.</span></td></tr>
+          </tbody>
+        </table>
       </div>
       <a class="more" href="#instalador"><span data-i18n="light13">Ver guia de instalação</span> ↓</a>
     </section>
@@ -114,6 +134,21 @@
       <div class="opt-panel" id="panel-4"><span data-i18n="light31">Seleciona none para NVMe, mq-deadline para SSD SATA e bfq para HDD. Ajusta afinidade de interrupções e opções de montagem para Btrfs, Ext4, F2FS e XFS.</span></div>
       <div class="opt-panel" id="panel-5"><span data-i18n="light32">Configura o PipeWire em 48 kHz, com quantum padrão de 512 amostras e intervalo de 64 a 1024.</span></div>
       <div class="opt-panel" id="panel-6"><span data-i18n="light33">Ajusta o makepkg para usar os processadores disponíveis e compilar código C e Rust para a CPU local.</span></div>
+      <div class="max-tools">
+        <h3><span data-i18n="cmp_tools">Ferramentas exclusivas da Max</span></h3>
+        <dl>
+          <div><dt><code>covenant-audit</code></dt><dd><span data-i18n="cmp_tool0">Confira a arquitetura, a prioridade das fontes de pacotes e as versões de Bash, Git, Fish, Gzip e SQLite.</span></dd></div>
+          <div><dt><code>covenant-benchmark</code></dt><dd><span data-i18n="cmp_tool1">Meça CPU, memória, compressão e compilação. Para incluir escrita em disco, acrescente <code>--disk "$PWD"</code>.</span></dd></div>
+          <div><dt><code>covenant-compiler</code></dt><dd><span data-i18n="cmp_tool2">Escolha GCC com LTO ou Clang com ThinLTO para uma compilação específica, sem alterar os demais projetos.</span></dd></div>
+        </dl>
+        <details>
+          <summary><span data-i18n="cmp_pgo">MachCtrl com PGO opcional</span></summary>
+          <p><span data-i18n="cmp_explain">O compilador usa um perfil gerado com leituras reais do painel do MachCtrl. Para incluir essa versão, gere primeiro o binário portátil com Rust, LLVM e Node.js. O BOLT é experimental e não entra na ISO.</span></p>
+          <div class="command"><code>bash performance/machctrl-pgo.sh --portable</code><button class="copy-btn" data-copy="bash performance/machctrl-pgo.sh --portable" data-i18n="i020">Copiar</button></div>
+          <p><span data-i18n="cmp_path">Substitua <code>DIRETORIO</code> pelo caminho exibido ao final da compilação.</span></p>
+          <div class="command"><code><span data-i18n="cmp_command">bash build-iso.sh --performance-max --machctrl-pgo=DIRETORIO</span></code></div>
+        </details>
+      </div>
     </section>
     <section class="gallery container">
       <div class="eyebrow">Covenant Collection</div>

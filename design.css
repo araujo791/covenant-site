@@ -265,3 +265,36 @@ article:after {content:"01";position:absolute;right:24px;top:14px;font:700 60px 
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after {animation:none!important;transition:none!important}
 }
+
+/* Comparação de perfis */
+.comparison,.max-tools {margin-top:52px}
+.comparison p,.max-tools p {max-width:800px}
+.comparison table {margin-top:26px;width:100%;table-layout:fixed;border-spacing:0;border-radius:18px;overflow:hidden;border:1px solid var(--border-strong);background:white;font-size:14px}
+.comparison :is(td,th) {padding:16px 22px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.comparison thead {background:#17244d;color:white;font:600 18px var(--display)}
+.comparison thead th:first-child {width:20%}
+.comparison thead th:nth-child(2) {width:32%}
+.comparison thead th:last-child {background:linear-gradient(110deg,#2655d6,#6839ce)}
+.comparison tbody :is(th,td) {border-top:1px solid #e0e6f8}
+.comparison tbody td {color:var(--text-muted)}
+.comparison td:last-child {background:#f3f3ff;color:#273467}
+.comparison tbody tr:hover :is(td,th) {background:#eaf1ff}
+.max-tools dl {margin:24px 0}
+.max-tools dl div {display:grid;grid-template-columns:230px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--border-strong)}
+.max-tools dt code {color:var(--accent);font-size:15px;font-weight:700}
+.max-tools dd {color:var(--text-muted)}
+.max-tools details {padding:20px 26px;border:1px solid #cfccfa;border-radius:16px;background:linear-gradient(105deg,#f0f4ff,#f5efff)}
+.max-tools summary {cursor:pointer;font:700 19px var(--display);color:#3f41b0}
+.max-tools details p {margin-top:18px}
+@media(max-width:700px){
+ .comparison table,.comparison thead,.comparison tbody {display:block}
+ .comparison tr {display:grid;grid-template-columns:44% 56%}
+ .comparison thead th:first-child {position:absolute;clip-path:inset(50%)}
+ .comparison thead th:nth-child(2) {width:auto}
+ .comparison thead {font-size:15px}
+ .comparison tbody th {grid-column:1/-1;background:#e7edfc;font-size:14px}
+ .comparison :is(td,th) {padding:11px;font-size:13px}
+ .comparison code {font-size:11.5px}
+ .max-tools dl div {grid-template-columns:1fr;gap:6px}
+ .max-tools details {padding:16px}
+}
