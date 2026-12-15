@@ -298,3 +298,14 @@ article:after {content:"01";position:absolute;right:24px;top:14px;font:700 60px 
  .max-tools dl div {grid-template-columns:1fr;gap:6px}
  .max-tools details {padding:16px}
 }
+
+/* Original Covenant wordmark on its dark background */
+.logo img, .art .wordmark {
+  background:#070b16;
+  border-radius:12px;
+  padding:4px 10px;
+  height:auto;
+  width:clamp(108px, 16vw, 164px);
+}
+.art.wordmark-panel {aspect-ratio:2.5;display:grid;place-items:center}
+.art .wordmark {position:relative;width:90%;padding:3%;border-radius:24px}
